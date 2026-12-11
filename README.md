@@ -1,30 +1,36 @@
 
-AVMS-Project-PHP
+# Apartment Visitor Management System
 
-The apartment Visitor Management system is a web-based technology that will revolutionize the way your society manages visitors and provide visitor pass to them. The visitor Management system is more important to security guards or security society. This web application provides a way to effectively control records & track society visitor traffic.
-Apartment Visitors Management System
+A PHP and MySQLi application for recording and reviewing visitor activity at an apartment or other managed site. The repository includes the administrator interface, database schema, and bundled frontend assets.
 
-In AVMS we use PHP and Mysqli database. This is the project which keeps records of visitors who visited in the company.
+## Technologies
 
-AVMS has one module i.e admin.
+- PHP with MySQLi
+- MySQL
+- HTML, CSS, and JavaScript
 
-Dashboard: In this sections, admin can briefly view how many visitors visited in a particular period.
-Visitors: In this section, admin adds new visitors by filling their information in add visitors sections and also view and manage visitors records. Admin also put visitors out time in the manage records section.
-Search: In this bar, admin can search a particular person by their name and phone number.
-Reports: In this section admin can generate visitors reports between two dates.
-Admin can also update his profile, change password and recover password.
+## Features
 
+- Dashboard with visitor activity summaries
+- Create and manage visitor records and visitor passes
+- Search visitor records
+- Generate visitor and pass reports for date ranges
+- Administrator profile and password-management pages
 
+## Requirements
 
-================================================
+- Apache with PHP
+- MySQL
+- PHP MySQLi extension
 
+XAMPP, WAMP, or an equivalent local PHP/MySQL stack can provide these services.
 
----
+## Installation
 
-## Developer
+1. Copy the `avms/` directory into your web server's document root.
+2. Create a MySQL database named `avmsdb`.
+3. Import [`SQL File/avmsdb.sql`](SQL%20File/avmsdb.sql) into that database.
+4. Configure the database connection in `avms/includes/dbconnection.php`.
+5. Open `http://localhost/avms/` in a browser.
 
-This project was developed and is maintained by **Gad Ishimwe**, a Full-Stack Developer based in Rwanda.
-
-- **Portfolio:** https://gadishimwe.vercel.app
-- **GitHub:** https://github.com/gadishiimwe
-- **LinkedIn:** https://www.linkedin.com/in/gad-ishimwe/
+Use local development credentials in the configuration file. Do not commit production database credentials or real visitor data.
