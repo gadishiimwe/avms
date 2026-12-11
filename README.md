@@ -1,35 +1,50 @@
-# Apartment Visitor Management System
+# Apartment Visitor Management System (AVMS)
 
-A PHP and MySQLi application for recording and reviewing visitor activity at an apartment or other managed site. The repository includes the administrator interface, database schema, and bundled frontend assets.
+A web-based visitor management application for apartments and other managed premises. AVMS provides an administrator workspace for registering visitors, managing visitor passes, searching records, and reviewing visitor activity.
 
-## Technologies
+## Project Overview
 
-- PHP with MySQLi
-- MySQL
-- HTML, CSS, and JavaScript
+The system is centered on helping site administrators maintain organized visitor records and monitor visitor access through a single application.
 
-## Features
+## Key Features
 
-- Dashboard with visitor activity summaries
-- Create and manage visitor records and visitor passes
-- Search visitor records
-- Generate visitor and pass reports for date ranges
-- Administrator profile and password-management pages
+- Administrator dashboard with visitor activity summaries
+- Visitor registration and record management
+- Visitor pass creation and management
+- Visitor search and record lookup
+- Visitor and pass details
+- Date-range reporting for visitor activity and passes
+- Administrator profile and password management
 
-## Requirements
+## Technology Stack
 
-- Apache with PHP
-- MySQL
-- PHP MySQLi extension
+- **Backend:** PHP
+- **Database:** MySQL
+- **Database access:** MySQLi
+- **Frontend:** HTML, CSS, JavaScript
 
-XAMPP, WAMP, or an equivalent local PHP/MySQL stack can provide these services.
+## Main Areas
 
-## Installation
+| Area | Purpose |
+|---|---|
+| Dashboard | Overview of recorded visitor activity |
+| Visitor management | Register, review, and search visitor records |
+| Pass management | Create and manage visitor passes |
+| Reports | Review visitor and pass records across date ranges |
+| Administration | Manage administrator account details |
 
-1. Copy the `avms/` directory into your web server's document root.
-2. Create a MySQL database named `avmsdb`.
-3. Import [`SQL File/avmsdb.sql`](SQL%20File/avmsdb.sql) into that database.
-4. Configure the database connection in `avms/includes/dbconnection.php`.
-5. Open `http://localhost/avms/` in a browser.
+## Project Purpose
 
-Use local development credentials in the configuration file. Do not commit production database credentials or real user data.
+AVMS explores how a simple information system can replace fragmented visitor logs with structured digital records, searchable history, and reporting tools for managed residential or business premises.
+
+## Developer
+
+**Designed and developed by Gad Ishimwe** — Full-Stack Developer and Digital Product Builder based in Kigali, Rwanda.
+
+- **GitHub:** [@gadishiimwe](https://github.com/gadishiimwe)
+- **Portfolio:** [gadishimwe.vercel.app](https://gadishimwe.vercel.app)
+- **LinkedIn:** [Gad Ishimwe](https://www.linkedin.com/in/gad-ishimwe/)
+
+---
+
+*Built as a practical visitor-record and access-management application using PHP and MySQL.*
