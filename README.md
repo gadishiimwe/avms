@@ -36,15 +36,12 @@ The system is centered on helping site administrators maintain organized visitor
 ## Project Purpose
 
 AVMS explores how a simple information system can replace fragmented visitor logs with structured digital records, searchable history, and reporting tools for managed residential or business premises.
+---
 
 ## Developer
 
-**Designed and developed by Gad Ishimwe** — Full-Stack Developer and Digital Product Builder based in Kigali, Rwanda.
+**Gad Ishimwe** — Full-Stack Developer and Digital Product Builder based in Kigali, Rwanda.
 
 - **GitHub:** [@gadishiimwe](https://github.com/gadishiimwe)
 - **Portfolio:** [gadishimwe.vercel.app](https://gadishimwe.vercel.app)
 - **LinkedIn:** [Gad Ishimwe](https://www.linkedin.com/in/gad-ishimwe/)
-
----
-
-*Built as a practical visitor-record and access-management application using PHP and MySQL.*
